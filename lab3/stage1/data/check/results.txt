@@ -1,0 +1,3 @@
+sequential: 20/20 queries match
+stream: 20/20 queries match
+forkjoin: 20/20 queries match

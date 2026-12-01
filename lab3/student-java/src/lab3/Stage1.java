@@ -4,15 +4,17 @@ import java.nio.file.Files;
 import java.util.Arrays;
 import java.util.stream.Collectors;
 
-public class Main {
+public class Stage1 {
     private static final int WARMUP_PASSES = 3;
     private static final int MEASUREMENT_PASSES = 5;
 
     public static void main(String... args) throws Exception {
         int nThreads = args.length == 0 ? 8 : Integer.parseInt(args[0]);
         var schedule = Schedule.open(java.nio.file.Path.of("../data/schedule.bin"));
-//        var solver = new SingleThreadSol(schedule);
-        var solver = new FirstParallelSol(schedule, nThreads);
+//        AbstractSolver solver = new SingleThreadSol(schedule);
+        AbstractSolver solver = args.length < 2
+                ? new FirstParallelSol(schedule, nThreads)
+                : new SecondParallelSol(schedule, nThreads, Integer.parseInt(args[1]));
 
         var queries = Files.readAllLines(java.nio.file.Path.of("../data/queries.txt"));
         for (int pass = 0; pass < WARMUP_PASSES; pass++) {
