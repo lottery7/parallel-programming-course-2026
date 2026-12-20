@@ -1,0 +1,9 @@
+impl lab3.FixedThreadPoolAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {request_pool=100, search_pool=100}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     25     500    229.6    295.4    298.5   0.00    20.60     99.25      0        0      0      37.3      217       0   HOLDS
+     30     600    231.2    295.3    297.1   0.00    25.33     99.09      0        0      0      37.4      217       0   HOLDS
+     35     700    290.3    295.7    302.6   0.14    43.43     97.87      0        0      0      37.4      217       0   fails
+     40     800    294.4    296.4    310.7   0.25    98.00     79.51      0        0      0      37.5      217       0   fails
+     45     900    294.8    296.3    303.1   0.22    99.78     63.49      0        0      0      37.6      217       0   fails
+     50    1000    294.8    296.2    299.0   0.00   100.00     52.59      0        0      0      37.4      217       0   fails
+

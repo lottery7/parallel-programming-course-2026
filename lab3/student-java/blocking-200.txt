@@ -1,0 +1,24 @@
+impl lab3.FixedThreadPoolAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {request_pool=200, search_pool=100}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     25     500    228.1    295.3    295.8   0.00    20.20     99.26      0        0      0      37.4      317       0   HOLDS
+     30     600    232.9    295.4    306.6   0.17    22.67     99.14      0        0      0      37.4      317       0   HOLDS
+     35     700    234.7    295.3    296.1   0.00    24.14     99.16      0        0      0      37.5      317       0   HOLDS
+     40     800    226.0    295.2    295.4   0.00    20.13     99.24      0        0      0      37.5      317       0   HOLDS
+     45     900    224.2    295.2    295.5   0.00    21.89     99.21      0        0      0      37.7      317       0   HOLDS
+     50    1000    229.0    295.2    296.9   0.00    24.10     99.15      0        0      0      37.4      317       0   HOLDS
+impl lab3.FixedThreadPoolAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {request_pool=200, search_pool=100}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     55    1100    228.2    295.4    304.3   0.09    20.18     99.25      0        0      0      37.5      317       0   HOLDS
+     60    1200    228.0    295.2    295.8   0.00    22.75     99.20      0        0      0      37.3      317       0   HOLDS
+     65    1300    230.3    295.3    297.5   0.00    23.54     99.17      0        0      0      37.3      317       0   HOLDS
+     70    1400    260.3    295.3    298.4   0.00    32.00     98.75      0        0      0      37.6      317       0   HOLDS
+impl lab3.FixedThreadPoolAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {request_pool=200, search_pool=100}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     80    1600    295.1    295.2    297.7   0.00    98.88     80.86      0        0      0      37.5      317       0   fails
+     85    1700    295.1    295.9    303.6   0.12    99.94     72.64      0        0      0      37.2      317       0   fails
+     90    1800    295.1    296.3    298.2   0.00    99.94     64.74      0        0      0      37.4      317       0   fails
+     95    1900    295.1    296.4    303.0   0.11   100.00     58.73      0        0      0      37.2      317       0   fails
+    100    2000    295.1    296.2    299.6   0.00   100.00     53.25      0        0      0      37.3      317       0   fails
+impl lab3.FixedThreadPoolAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {request_pool=200, search_pool=100}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     75    1500    294.9    295.6    299.8   0.00    91.40     89.67      0        0      0      37.5      317       0   fails
